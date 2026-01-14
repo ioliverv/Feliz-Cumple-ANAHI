@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños 💜ANAHI💜</title>
+
+    <!-- Meta Description & Open Graph -->
+    <meta name="description"
+        content="Hoy nació hace unos añitos una persona maravillosa. Te mereces todo lo bonito del mundo y un día lleno de cosas hermosas. ¡Feliz Cumpleaños!- Oliver🩵">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Feliz Cumpleaños 💜ANAHI💜">
+    <meta property="og:description"
+        content="Hoy nació hace unos añitos una persona maravillosa. Te mereces todo lo bonito del mundo y un día lleno de cosas hermosas. ¡Feliz Cumpleaños! - Oliver🩵">
+    <meta property="og:image" content="https://ioliverv.github.io/Feliz-Cumple-ANAHI/assets/images/preview-candle.png">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Feliz Cumpleaños 💜ANAHI💜">
+    <meta property="twitter:description"
+        content="Hoy nació hace unos añitos una persona maravillosa. Te mereces todo lo bonito del mundo y un día lleno de cosas hermosas. ¡Feliz Cumpleaños! - Oliver🩵">
+    <meta property="twitter:image"
+        content="https://ioliverv.github.io/Feliz-Cumple-ANAHI/assets/images/preview-candle.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <!-- --- IMPORTS --- -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/decorations.css">
+    <link rel="stylesheet" href="css/effects.css">
+    <link rel="stylesheet" href="css/text-animation.css">
+    <link rel="stylesheet" href="css/cards.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+        <!-- --- GLOBAL PARTICLES --- -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <!-- --- CARDS SECTION --- -->
+        <section id="card-section" class="hidden"></section>
+
+
+        <section id="message-section" class="hidden">
+            <div id="message-container">
+
+            </div>
+        </section>
+
+
+        <canvas id="puzzle-canvas" style="display: none;"></canvas>
+
+
+        <div id="puzzle-message" class="hidden">
+            <p>Une los puntos</p>
+        </div>
+
+        <!-- --- CANDLE SECTION --- -->
+        <section id="candle-section">
+            <div class="candle-container">
+                <div class="candle">
+                    <div class="wick"></div>
+                    <div class="flame"></div>
+                    <div class="smoke"></div>
+                </div>
+            </div>
+
+            <p class="candle-text">PIDE UN DESEO <br> <span
+                    style="font-size: 0.6em; display: block; margin-top: 10px;">(TOCA LA VELA)</span></p>
+        </section>
+
+        <!-- --- CAKE SECTION --- -->
+        <section id="cake-intro" class="section cake-section" style="display: none;">
+
+            <!-- Extra Decorations (Balloons, Gifts, Flowers) -->
+            <div class="extra-decorations">
+
+                <!-- Balloons -->
+                <div class="deco-balloon b1"></div>
+                <div class="deco-balloon b2"></div>
+                <div class="deco-balloon b3"></div>
+                <div class="deco-balloon b4"></div>
+                <div class="deco-balloon b5"></div>
+                <div class="deco-balloon b6"></div>
+                <div class="deco-balloon b7"></div>
+                <div class="deco-balloon b8"></div>
+
+
+                <!-- Flowers -->
+                <div class="deco-flower f1"></div>
+                <div class="deco-flower f2"></div>
+                <div class="deco-flower f3"></div>
+                <div class="deco-flower f4"></div>
+                <div class="deco-flower f5"></div>
+                <div class="deco-flower f6"></div>
+                <div class="deco-flower f7"></div>
+                <div class="deco-flower f8"></div>
+
+
+                <!-- Gifts -->
+                <div class="deco-gift g1"></div>
+                <div class="deco-gift g2"></div>
+                <div class="deco-gift g3"></div>
+                <div class="deco-gift g4"></div>
+                <div class="deco-gift g5"></div>
+                <div class="deco-gift g6"></div>
+                <div class="deco-gift g7"></div>
+                <div class="deco-gift g8"></div>
+
+
+                <!-- More Balloons -->
+                <div class="deco-balloon b9"></div>
+                <div class="deco-balloon b10"></div>
+                <div class="deco-balloon b11"></div>
+                <div class="deco-balloon b12"></div>
+
+
+                <!-- More Flowers -->
+                <div class="deco-flower f9"></div>
+                <div class="deco-flower f10"></div>
+                <div class="deco-flower f11"></div>
+                <div class="deco-flower f12"></div>
+            </div>
+
+            <h1 class="birthday-title">Feliz Cumpleaños<br><span class="name">ANAHI</span></h1>
+
+
+
+            <p class="instruction-text">Toca el pastel muchas veces... y sigue ✨</p>
+
+
+        </section>
+
+    </main>
+
+    <!-- --- SPLATTER OVERLAY --- -->
+    <div id="cake-splatter"></div>
+
+    <!-- --- AUDIO ASSETS --- -->
+    <audio id="bg-music" loop preload="auto" playsinline>
+        <source src="assets/audio/background.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <audio id="cards-music" loop preload="auto" playsinline>
+        <source src="assets/audio/cards_bg.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <svg style="position: absolute; width:0; height:0; pointer-events: none;">
+        <defs>
+            <filter id="goo">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="15" result="blur" />
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -10"
+                    result="goo" />
+                <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+            </filter>
+        </defs>
+    </svg>
+
+
+
+    <script async src="https://unpkg.com/three@0.150.0/build/three.min.js"></script>
+
+    <!-- --- SCRIPTS --- -->
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

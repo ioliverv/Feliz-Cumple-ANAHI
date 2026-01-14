@@ -1,0 +1,195 @@
+/* --- KEYFRAMES --- */
+@keyframes bounce-letter {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+        text-shadow: 0 15px 5px rgba(0, 0, 0, 0.2);
+    }
+}
+
+/* --- LETTER STYLES --- */
+.bouncing-letter {
+    display: inline-block;
+    animation: bounce-letter 1.5s infinite ease-in-out;
+}
+
+.name .bouncing-letter {
+    color: inherit;
+}
+
+.bouncing-letter:hover {
+    color: #ffd700;
+    transform: scale(1.2) translateY(-5px);
+    transition: all 0.2s;
+}
+
+@keyframes float-letter {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.floating-letter {
+    display: inline-block;
+    animation: float-letter 3s infinite ease-in-out;
+    color: #e91e63 !important;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-shadow: none;
+
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+.floating-letter:hover {
+    color: #ff69b4;
+    transform: scale(1.2) translateY(-5px);
+    transition: all 0.2s;
+}
+
+/* --- PUZZLE MESSAGE --- */
+#puzzle-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2001;
+    pointer-events: none;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+#puzzle-message p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+    color: #ff4081;
+    text-shadow: 0 0 10px rgba(255, 64, 129, 0.5);
+    animation: pulseMessage 2s infinite ease-in-out;
+}
+
+@keyframes pulseMessage {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    #puzzle-message p {
+        font-size: 2.5rem;
+    }
+}
+
+/* --- CAKE SECTION --- */
+.cake-section {
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1200px;
+    margin: 0;
+    padding: 0;
+}
+
+.instruction-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #ff1744;
+
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+
+    width: 100%;
+    max-width: 90vw;
+    text-align: center;
+
+    letter-spacing: 4px;
+    font-weight: 900;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 4s ease-out, transform 4s ease-out;
+    text-transform: uppercase;
+    z-index: 10000;
+    text-shadow: 0 0 15px rgba(255, 64, 129, 0.9), 0 0 30px rgba(255, 64, 129, 0.6), 3px 3px 6px rgba(0, 0, 0, 0.8);
+}
+
+.instruction-text.visible {
+    opacity: 0.95;
+    animation: gentle-pulse 3s infinite ease-in-out;
+    animation-delay: 2.5s;
+}
+
+@keyframes gentle-pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.92;
+    }
+
+    50% {
+        transform: scale(1.02);
+        opacity: 0.98;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 0.92;
+    }
+}
+
+.instruction-text.fade-out {
+    opacity: 0;
+    transform: translateX(-50%) translateY(20px);
+    animation: none;
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+@media (max-width: 768px) {
+    .instruction-text {
+        font-size: 1.3rem;
+        top: 40px;
+        letter-spacing: 2px;
+    }
+
+    .birthday-title {
+        font-size: 2.5rem;
+    }
+
+    .birthday-title .name {
+        font-size: 3.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .instruction-text {
+        font-size: 1rem;
+        top: 30px;
+        letter-spacing: 1px;
+    }
+}
